@@ -1,0 +1,40 @@
+/* Fit the classroom menu to the available window, preserving image proportions. */
+html,body{height:100%;height:100dvh;min-height:0;overflow:hidden}
+body{display:flex;flex-direction:column}
+.topbar{flex:none;padding:8px 0 4px;gap:12px}
+.nav-wrap{flex:none;margin-bottom:0}
+.nav-row{gap:10px;padding:4px 4px 10px}
+.era-btn,.era-btn.all-btn{flex:1 0 0;min-width:0;max-width:225px;gap:3px}
+.era-art,.all-btn .all-mark{height:clamp(40px,12dvh,110px);width:100%;aspect-ratio:auto}
+.era-btn span,.era-btn[data-era="清"] span,.era-btn[data-era="民國"] span,.all-btn span{font-size:clamp(14px,1.3vw,17px)}
+main{flex:1;min-height:0;padding:0 0 8px;display:flex}
+.stage{height:100%;min-height:0;width:min(1280px,calc(100% - 30px));padding:12px 78px 24px}
+.wallet{width:100%;height:100%;min-height:0;aspect-ratio:auto;max-width:1040px}
+.stack-card{width:92%;height:calc(100% - 36px);aspect-ratio:auto}
+.back3{top:0}.back2{top:10px}.back1{top:22px}
+.active-card{top:36px;grid-template-rows:minmax(0,1fr) auto}
+.card-info{min-height:0;padding:12px 20px;gap:12px}
+.card-title{font-size:clamp(20px,2.1vw,34px);line-height:1.2;margin-top:4px}
+.card-image{object-fit:contain}.arrow{top:50%;height:80px;width:58px}
+.open-btn{min-height:48px;min-width:132px;padding:0 16px}
+.hint{bottom:0;font-size:13px}
+@media(max-width:620px){
+ .topbar,.nav-wrap{width:calc(100% - 20px)}
+ .nav-row{gap:8px;overflow-x:auto}
+ .era-btn,.era-btn.all-btn{flex:0 0 110px}
+ .era-art,.all-btn .all-mark{height:58px}
+ .stage{width:100%;padding:6px 8px 6px}
+ .stack-card{width:96%}.card-info{padding:10px 14px;gap:8px;grid-template-columns:1fr}
+ .card-title{font-size:20px}.card-actions{justify-content:space-between}
+ .arrow{width:38px;height:58px}.arrow.prev{left:8px}.arrow.next{right:8px}
+ .hint{display:none}
+}
+@media(max-height:520px){
+ .topbar{padding:3px 0}.grade{min-height:32px}.manage-btn{padding:6px 14px}
+ .era-art,.all-btn .all-mark{height:38px}.nav-row{padding-bottom:4px}
+ .stage{padding-top:2px;padding-bottom:4px}.hint{display:none}
+ .stack-card{height:calc(100% - 18px)}.active-card{top:18px}.back1{top:12px}.back2{top:6px}
+ .card-info{grid-template-columns:minmax(0,1fr) auto;padding:6px 14px;gap:8px}
+ .card-title{font-size:18px}.card-kicker{font-size:12px}.open-btn{min-height:36px;font-size:14px}
+ .card-actions{gap:6px}.count{min-width:50px}
+}

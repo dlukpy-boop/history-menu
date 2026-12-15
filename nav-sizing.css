@@ -1,0 +1,9 @@
+.topbar{justify-content:flex-end;padding:10px 0 6px}
+.nav-row{align-items:flex-start}
+.era-btn,.era-btn.all-btn{flex:0 0 clamp(175px,14vw,225px);aspect-ratio:auto;height:auto;overflow:visible;background:transparent;box-shadow:none;border-radius:14px;display:flex;flex-direction:column;align-items:center;gap:7px}
+.era-art{display:block;width:100%;height:auto;aspect-ratio:1.9;pointer-events:none;overflow:visible}
+.era-btn:after{display:none}
+.era-btn span,.era-btn[data-era="清"] span,.era-btn[data-era="民國"] span,.all-btn span{position:static;transform:none;font-size:17px;line-height:1.4;letter-spacing:.05em;text-align:center;text-shadow:none}
+.all-btn .all-mark{width:100%;height:auto;aspect-ratio:1.9;border:1px solid #d8b15e66;border-radius:22px;background:linear-gradient(145deg,#292e39,#12151b);display:grid;place-items:center;font-size:32px}
+@media(max-width:950px){.era-btn,.era-btn.all-btn{flex-basis:190px}}
+@media(max-width:620px){.era-btn,.era-btn.all-btn{flex-basis:170px}}
